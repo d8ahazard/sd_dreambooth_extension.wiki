@@ -32,5 +32,5 @@
 - [Regression in 0.36.0, training broken when fine-tuning RoBERTa on 3090 #121](https://github.com/TimDettmers/bitsandbytes/issues/121)  
 
 ## Diffusers
-✅ 0.10.2  (**default**)
+✅ 0.10.2  (**default**)  
 ❌(*1*) 0.11.1
