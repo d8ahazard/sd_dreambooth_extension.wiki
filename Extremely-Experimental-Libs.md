@@ -22,14 +22,14 @@
 *2*❌ 0.0.16  
 
 ### Potentially related issues
-1. [NaNs in backward pass when training with the huggingface diffusers-style trainer and unet. #631](https://github.com/facebookresearch/xformers/issues/631)  
+- [NaNs in backward pass when training with the huggingface diffusers-style trainer and unet. #631](https://github.com/facebookresearch/xformers/issues/631)  
 
 ## BitsAndBytes
 **(Standard)** ✅ 0.35.0  
 *2*. ❌ 0.36.0.post2  
 
 ### Potentially related issues
-1. [Regression in 0.36.0, training broken when fine-tuning RoBERTa on 3090 #121](https://github.com/TimDettmers/bitsandbytes/issues/121)  
+- [Regression in 0.36.0, training broken when fine-tuning RoBERTa on 3090 #121](https://github.com/TimDettmers/bitsandbytes/issues/121)  
 
 ## Diffusers
 **(Standard)** ✅ 0.10.2  
