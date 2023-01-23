@@ -9,28 +9,28 @@
 *3*. VRAM does not clear properly; Must manually restart project to clear.  
 
 ## Torch
-**(Standard)** ✅ torch-1.12.1+cu116  
+✅ torch-1.12.1+cu116  (**default**)
 ✅ [torch-1.13.1+cu116](https://pytorch.org/get-started/locally/#start-locally)  
-*2*⚠️ [torch-1.13.1+cu117](https://pytorch.org/get-started/locally/#start-locally)  
-*3*⚠️ [torch-2.0.0.dev20230106](https://pytorch.org/get-started/pytorch-2.0/#requirements)  
+⚠️(*2*) [torch-1.13.1+cu117](https://pytorch.org/get-started/locally/#start-locally)  
+⚠️(*3*) [torch-2.0.0.dev20230106](https://pytorch.org/get-started/pytorch-2.0/#requirements)  
 
 ## Xformers
-**(Standard)** ✅ 0.0.14.dev0  
-*2*❌ 0.0.14  
-*2*❌ 0.0.15.dev0  
-*2*❌ 0.0.15  
-*2*❌ 0.0.16  
+✅ 0.0.14.dev0  (**default**)
+❌(*2*) 0.0.14  
+❌(*2*) 0.0.15.dev0  
+❌(*2*) 0.0.15  
+❌(*2*) 0.0.16  
 
 ### Potentially related issues
 - [NaNs in backward pass when training with the huggingface diffusers-style trainer and unet. #631](https://github.com/facebookresearch/xformers/issues/631)  
 
 ## BitsAndBytes
-**(Standard)** ✅ 0.35.0  
-*2*. ❌ 0.36.0.post2  
+✅ 0.35.0  (**default**)
+❌(*2*) 0.36.0.post2  
 
 ### Potentially related issues
 - [Regression in 0.36.0, training broken when fine-tuning RoBERTa on 3090 #121](https://github.com/TimDettmers/bitsandbytes/issues/121)  
 
 ## Diffusers
-**(Standard)** ✅ 0.10.2  
-*1*❌ 0.11.1
+✅ 0.10.2  (**default**)
+❌(*1*) 0.11.1
