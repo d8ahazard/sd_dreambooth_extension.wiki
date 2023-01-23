@@ -9,13 +9,13 @@
 *3*. VRAM does not clear properly; Must manually restart project to clear.  
 
 ## Torch
-✅ torch-1.12.1+cu116  (**default**)
+✅ torch-1.12.1+cu116  (**default**)  
 ✅ [torch-1.13.1+cu116](https://pytorch.org/get-started/locally/#start-locally)  
 ⚠️(*2*) [torch-1.13.1+cu117](https://pytorch.org/get-started/locally/#start-locally)  
 ⚠️(*3*) [torch-2.0.0.dev20230106](https://pytorch.org/get-started/pytorch-2.0/#requirements)  
 
 ## Xformers
-✅ 0.0.14.dev0  (**default**)
+✅ 0.0.14.dev0  (**default**)  
 ❌(*2*) 0.0.14  
 ❌(*2*) 0.0.15.dev0  
 ❌(*2*) 0.0.15  
@@ -25,7 +25,7 @@
 - [NaNs in backward pass when training with the huggingface diffusers-style trainer and unet. #631](https://github.com/facebookresearch/xformers/issues/631)  
 
 ## BitsAndBytes
-✅ 0.35.0  (**default**)
+✅ 0.35.0  (**default**)  
 ❌(*2*) 0.36.0.post2  
 
 ### Potentially related issues
