@@ -21,7 +21,7 @@ The most important step - the other settings do not matter if you have bad datas
 
 ## Source Images
 ### What makes good training images?
-- High resolution - images downscaled to 512px squares (or similar, see [[Bucketing|Bucketing]] page).
+- High resolution - images downscaled to 512px squares or 768px squares, depending on the model (1.5->512 || 2.1->768) (or even higher, see [[Bucketing|Bucketing]] page).
 - Unobstructed view of the training subject
 - Simple composition
 - Variety - If you are training a person, more background/lighting/clothing/facial expression/pose variations are better
