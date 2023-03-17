@@ -263,7 +263,8 @@ If you used **Save Frequency**, you will see multiple checkpoints with different
 More step = more training.
 
 Select your model from the checkpoint list.
-Create a prompt with your keyword (e.g. "*a photo of `timwalz`*"), and generate several images.
+Create a prompt with your keyword
+ and generate several images.
 Repeat this process for a few prompts.
 
 If the output does not resemble your training subject, you may need to train for longer:
