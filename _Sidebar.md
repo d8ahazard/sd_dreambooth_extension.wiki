@@ -15,8 +15,6 @@
 * [[Gradient Accumulation|Batch-Size#grad-accumulation]]
 * [[Learning Rate Scheduler|Learning-Rate-Scheduler]]
 * [[Warmup|Learning-Rate-Scheduler#Learning-Rate-Scheduler#warmup-%EF%B8%8F]]
-* [[Bucketing|Bucketing]]
-* [[Captioning|Captioning]]
 
 **Troubleshooting**
 * [[Out of memory|Troubleshooting#OOM]]
