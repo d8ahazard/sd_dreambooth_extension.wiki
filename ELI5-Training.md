@@ -11,7 +11,7 @@
 
 
 # Preamble
-These settings are a starting point. **Optimal** setting will be specific to your dataset / environment.
+These settings are a starting point. Optimal settings will vary between datasets and environments.
 Getting a great model may take multiple attempts.
 This guide covers the basics. We'll probably add a separate page to describe the more advanced options.
 
