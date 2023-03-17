@@ -117,7 +117,7 @@ A **Learning Rate** of `2e-6` is a good place to start.
 Increase to train faster at potentially reduced quality and vice versa.
 Lowering **LR** has diminishing returns, so don't bother setting LR below `1e-6` with the default scheduler/attention/optimizers.
 
-**LoRa** uses a separate set of **Learning Rate** fields because the **LR** values for LoRa are much higher than normal dreambooth.
+**LoRa** uses a separate set of **Learning Rate** fields because the **LR** values are much higher for LoRa than normal dreambooth.
 For **LoRa**, the **LR** defaults are `1e-4` for UNET and `5e-5` for Text.
 
 The **LR Scheduler** settings allow you to control how LR changes during training.
