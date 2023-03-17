@@ -11,7 +11,7 @@
 
 
 # Preamble
-These settings are a starting point. **Optimal** setting will be highly specific to your dataset / environment. For better results, read the rest of the wiki and do your own testing to get a better understanding of how to create datasets and configure dreambooth.
+These settings are a starting point. **Optimal** setting will be specific to your dataset / environment. For better results, read the rest of the wiki and do your own testing to get a better understanding of how to create datasets and configure dreambooth.
 
 This guide covers the basics. We'll probably add a separate page to describe the more advanced options.
 
