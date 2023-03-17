@@ -11,8 +11,8 @@
 
 
 # Preamble
-These settings are a starting point. **Optimal** setting will be specific to your dataset / environment. For better results, read the rest of the wiki and do your own testing to get a better understanding of how to create datasets and configure dreambooth.
-
+These settings are a starting point. **Optimal** setting will be specific to your dataset / environment.
+Getting a great model may take multiple attempts.
 This guide covers the basics. We'll probably add a separate page to describe the more advanced options.
 
 
@@ -276,7 +276,5 @@ Repeat until you are happy.
 If the output has weird textures or everything in the images starts to look like your training subject (bleed), you trained too much.
 
 # Other info
-Getting a great model may take multiple attempts.
-
 You can generate a checkpoint anytime with the **Generate Checkpoint** button.
 You can also use your custom checkpoints as **Source Checkpoints** if you want to resume training from a previous step count.
