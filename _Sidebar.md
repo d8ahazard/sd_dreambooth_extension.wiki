@@ -3,10 +3,10 @@
 
 **Getting Started**
 
-* [[Basics|Basics]]
 * [[Installing the extension|Installation]]
 * [[ELI5 Training|ELI5-TRAINING]]
 * [[Anime Training|Anime-Training]]
+* [[Basics|Basics]]
 
 **Advanced Stuffs**
 
