@@ -20,10 +20,4 @@
 * [[Out of memory|Troubleshooting#OOM]]
 * [[Overtrain|Troubleshooting#Overtraining]]
 * [[Debugging|Troubleshooting#Debugging]]
-* [[Optimal Batch Size|Batch-Size#batch-size-suggestions]]
-* [[Commits Hall of Fame|Commits-Hall-of-Fame]]
-* [[Extremely Experimental Libs|Extremely-Experimental-Libs]]
-
-**Changelog of main revisions**
-
-* [Changelog]
+* [[Batching|Troubleshooting#batching-and-grad]]
