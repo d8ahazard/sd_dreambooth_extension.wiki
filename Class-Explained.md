@@ -1,5 +1,3 @@
-# Class Explained
-
 When you train with captions, the model will associate each input images with each and every token in the associated caption.
 This is undesirable if you are training a specific subject like a person.
 
