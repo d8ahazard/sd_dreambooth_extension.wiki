@@ -9,7 +9,7 @@ Check out the [[ELI5 Training|ELI5-Training]] guide.
 
 This is a WIP port and extension of [Shivam Shriao's Diffusers Repo](https://github.com/ShivamShrirao/diffusers/tree/main/examples/dreambooth), which is a modified version of the default [Huggingface Diffusers Repo](https://github.com/huggingface/diffusers) optimized for better performance on lower-VRAM GPUs.
 
-Several features have added including:
+Many new features have been added such as:
 - LoRa and LoRa Extended
 - Training multiple concepts simultaneously
 - Improved dataset processing (e.g. bucketing, caption processing, and caching)
