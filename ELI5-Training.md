@@ -44,7 +44,7 @@ DreamBooth with "learn" the whole image (objects, colors, sharpness, background,
 ## Bucketing
 You can use any resolution and any image format supported by the Pillow library (which is most formats).
 This extension will automatically scale your images to the **Resolution** set on the **Settings** tab of the **Input** column.
-They may also be slightly cropped to a nearby resolution to create buckets for performance and quality reason.
+The extension might slightly crop them to nearby resolution to create buckets for performance and quality reason.
 You can preview the output of this process using the **Bucket Cropping** section on the **Testing** tab of the **Input** column.
 
 ## Captioning
