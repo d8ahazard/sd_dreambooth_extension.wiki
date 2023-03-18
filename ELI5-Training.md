@@ -192,7 +192,7 @@ which would feed the instance images into dreambooth as:
 
 and generate class images using:
 
-(1) `A photo of cat dancing`, (2) `Close up, bedroom background`, (3) `the cat`
+(1) `A photo of cat dancing`, (2) `cat, Close up, bedroom background`, (3) `the cat`
 
 **NOTE**: Your **Instance Token** (like all tokens) will inherit its value from the source model.
 For this reason, **Instance Token** like `Sarah` are not recommended and unique "unclaimed" tokens like `ohwx` are encouraged.
