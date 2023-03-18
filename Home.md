@@ -1,7 +1,3 @@
-## ⚠️Warning⚠️
-
-The main branch is akin to a beta release, expect bugs. Any other branches are early alpha and may break core features. Please be patient and descriptive when creating issues or requesting help in the [Discord](https://discord.gg/pdh69hs8cX).
-
 ## Looking for a Guide?
 Check out the [[ELI5 Training|ELI5-Training]] guide.
 
@@ -15,3 +11,7 @@ Many new features have been added such as:
 - Improved dataset processing (e.g. bucketing, caption processing, and caching)
 - Expanded optimizer, attention, and scheduler options
 - Finer control of class image generation
+
+## ⚠️Warning⚠️
+
+The main branch is akin to a beta release, we are still squashing all the bugs. Any other branches are early alpha and may break core features. Please be patient and descriptive when creating issues or requesting help in the [Discord](https://discord.gg/pdh69hs8cX).
