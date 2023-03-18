@@ -8,28 +8,4 @@ This is a WIP port of [Shivam Shriao's Diffusers Repo](https://github.com/Shivam
 
 **Currently only 10GB and higher VRAM GPUs are supported**
 
-It also adds several other features, including training multiple concepts simultaneously, and (Coming soon) Inpainting training.
-
-
-## Getting Started
-
-* [[Basics|Basics]]
-* [[Installing the extension|Installation]]
-* [[ELI5 Training|ELI5-TRAINING]]
-
-## Advanced Stuffs
-
-* [[All settings explained|Settings]]
-* [[API|API]]
-* [[Batch Size|Batch-Size]]
-* [[Gradient Accumulation|Batch-Size#grad-accumulation]]
-
-**Troubleshooting**
-* [[Out of memory|Troubleshooting#OOM]]
-* [[Overtrain|Troubleshooting#Overtraining]]
-* [[Debugging|Troubleshooting#Debugging]]
-* [[Optimal Batch Size|Batch-Size#batch-size-suggestions]]
-
-**Changelog of main revisions**
-
-* [Changelog]
+It also adds several other features, including training multiple concepts simultaneously, and bucketing.
