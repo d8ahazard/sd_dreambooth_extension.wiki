@@ -10,6 +10,7 @@
 
 **Advanced Stuffs**
 
+* [[Class explained|Class-Explained]]
 * [[All settings explained|Settings]]
 * [[API|API]]
 * [[Batch Size|Batch-Size]]
