@@ -236,7 +236,7 @@ Snapshots take up a lot of hard-drive space.
 
 **LoRa UNET** and **Text Encoder Rank** are basically the quality sliders for Lora output.
 The higher the ranks = higher quality = larger output files.
-We recommend starting with both set to `64`, which will produce `~200MB` output files.
+We recommend starting with both set to `32`, which will produce `~100MB` output files.
 
 When **LoRa** is enabled, the **Checkpoints** settings will be used to generate checkpoints with your **LoRa** merged in.
 However, we recommend disabling them and using the **LoRa Weights** setting at the bottom of the **LoRa** section instead.
