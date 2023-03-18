@@ -152,14 +152,16 @@ If you are training a style, you can skip the rest of this tab.
 
 ### Training Prompts
 This section is after **Filewords** in the UI, but is listed first in this guide for explanation reasons.
+If you would like to learn more about **Class Images/Prompts**, see the [Class Explained](#class-explained) section at the bottom.
 If you are not using class images, you do not need to set a **Class Prompt** or **Class Token**.
 
 **Instance Prompt** is a description of the instance images (the concept you are training).
 If you are using captions (described above), you can put `[filewords]` and the instance prompt will be substituted for the captions.
-For example, if I am training on pictures of a cat named Rufus, I may put `photo of Rufus`.
+For example, if I am training on images of a cat named Rufus, I may put `photo of Rufus`.
 Or even better, I could put `[filewords]` for the **Instance Prompt**, and use captions like `close up photo of Rufus` and `Rufus wearing a cowboy hat`.
 **Class Prompt** is a description of the images excluding your concept (this will make more sense after reading the **Filewords** section).
-You can put `[filewords]` for the **Class Prompt** and your captions will be used to generate class pictures.
+
+You can put `[filewords]` for the **Class Prompt** and your captions will be used to generate class images.
 In my example, Rufus is a cat, so my class prompt may be `photo of a cat`.
 Don't overthink the class, close enough is good enough.
 **Classification Image Negative Prompt** is only used for class image generation (it is not fed into dreambooth, like the other 2 prompts).
@@ -169,14 +171,15 @@ For example, you may put `worst quality, low quality`.
 ### Filewords
 Skip this section if you are not using `[filewords]` in your **Instance Prompt** or **Class Prompt**.
 
-These tokens are mixed with your **Instance** and **Class Prompts**.
-Conventionally, the **Instance Token** should be what you use to evoke the trained concept once you are done training
+The **Instance** and **Class Tokens** These tokens are mixed with your prompts.
+Conventionally, the **Instance Token** is what you will use to evoke the trained concept once you are done training
 and the **Class Token** is 1-or-2 word description of the concept's class.
+
 In my previous example, **Instance Token** would be `Rufus` and the **Class Token** would be `cat`.
 These Tokens are mixed with your **Instance Prompt** and **Class Prompt**.
 See the example below.
 
-Imagine I have 3 pictures of Rufus with the captions:
+Imagine I have 3 images of Rufus with the captions:
 
 (1) `A photo of Rufus dancing`, (2) `Close up, bedroom background`, (3) `Rufus the cat`
 
@@ -195,7 +198,7 @@ and generate class images using:
 (1) `A photo of cat dancing`, (2) `cat, Close up, bedroom background`, (3) `the cat`
 
 **NOTE**: Your **Instance Token** (like all tokens) will inherit its value from the source model.
-For this reason, **Instance Token** like `Sarah` are not recommended and unique "unclaimed" tokens like `ohwx` are encouraged.
+For this reason, an **Instance Token** like `Sarah` is not recommended and unique "unclaimed" tokens like `ohwx` are preferred.
 
 ### Sample Prompts
 **Sample Image Prompt** and **Sample Negative Prompt** are the prompts used for generating sample images during and after training.
@@ -213,12 +216,11 @@ to generate 5 sample images every 10 epochs.
 ### Image Generation and Sample Image Generation
 These are the settings for **Class** and **Sample** image generation.
 
-The **Number of Samples to Generate** can be increased to generate more class pictures
-(more class pictures = more variety = more flexible output model).
-If you are using class pictures, 5 is number to start with.
-Each **Instance** picture and each **Class** picture is fed into dreambooth **once** per epoch
-(there's some added complexity for multiple image buckets, but you can ignore this).
-
+The **Number of Samples to Generate** can be increased to generate more class images
+(more class images = more variety = more flexible output model).
+If you are using class images, 5 is number to start with.
+Each **Instance** image and 1 of its associated **Class** image is fed into dreambooth during an epoch.
+Increasing will the number of class images will **not** increase the ratio of class to instance images that are fed into dreambooth.
 
 ## Saving tab
 
@@ -264,7 +266,7 @@ More step = more training.
 
 Select your model from the checkpoint list.
 Create a prompt with your keyword
- and generate several images.
+and generate several images.
 Repeat this process for a few prompts.
 
 If the output does not resemble your training subject, you may need to train for longer:
@@ -279,3 +281,54 @@ If the output has weird textures or everything in the images starts to look like
 # Other info
 You can generate a checkpoint anytime with the **Generate Checkpoint** button.
 You can also use your custom checkpoints as **Source Checkpoints** if you want to resume training from a previous step count.
+
+
+## Class Explained
+
+When you train with captions, the model will associate each input images with each and every token in the associated caption.
+This is undesirable if you are training a specific subject like a person.
+
+For example, let's say I am making a model of `Arnold Schwarzenegger`.
+I have 3 instance images of him with the following captions (no `[filewords]`):
+
+(1) `Arnold Schwarzenegger, man, sunglasses, black coat, muscular, scene from Terminator`, (2) `Arnold Schwarzenegger, man, suit, red tie, smiling`, (3) `Arnold Schwarzenegger, muscular, smiling, man, flexing, black and white`
+
+If I trained on these images without class images, the output model could probably make good images of Arnold.
+**However**, the rest of the words in my captions will also be influenced.
+Using the prompt `man` on the output model, will output men that look like Arnold.
+The more frequently a word shows up through all of my captions, the more it will be influenced.
+Rarer words are more susceptible to training, so `man` should take more training to be influenced than `Governator`.
+
+This is where class images come in.
+Let's say I reuse the same captions with the following configuration:
+
+- **Instance Token** = `Arnold Schwarzenegger`
+- **Class Token** = `man`
+- **Instance Prompt** = `[filewords]`
+- **Class Prompt** = `[filewords]`
+- **# Class Images** = `1`
+
+Your captions will be processed into the following class captions:
+
+(1) `man, sunglasses, black coat, muscular, scene from Terminator`, (2) `man, suit, red tie, smiling`, (3) `muscular, smiling, man, flexing, black and white`
+
+The extension will generate `1` class image for each instance image.
+These class image and caption pairs will be fed into dreambooth alongside your instance images.
+Now the word `man` will be trained on Arnold and the other 3 (presumably random) men in the class images.
+This should help retain the source model's concept of a man.
+
+If you have a small dataset or do a large amount of training, `1` class image per instance image may be insufficient.
+In the Arnold example, `man` would start looking like Arnold **or** the men in the class images.
+If all the class image men are bald, `man` would be biases towards bald men.
+By using a greater # of class images, we can include more pictures of randomly generated men,
+which will capture more of the source model's concept of a man and reduce the amount of bias in the trained model.
+
+Lastly, a couple important notes on the implementation of class pictures.
+Each **Instance** image and 1 of its associated **Class** image is fed into dreambooth during an epoch.
+(there's some added complexity when using multiple image buckets, but you can ignore this).
+Increasing will the number of class images will **not** increase the ratio of class to instance images that are fed into dreambooth.
+The weight of class images is controlled by the **Prior Weight Loss** field in the **Advanced** section of the **Settings** tab.
+
+- **Prior Weight Loss** = `1.0` (probably too high, stuff will mostly look like your class images)
+- **Prior Weight Loss** = `0.01` (too low, class images will be ignored)
+- **Prior Weight Loss** = `0.15` - `0.4` (this is typically the range I stay in)
