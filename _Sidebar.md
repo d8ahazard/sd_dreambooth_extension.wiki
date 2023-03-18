@@ -6,7 +6,7 @@
 * [[Basics|Basics]]
 * [[Installing the extension|Installation]]
 * [[ELI5 Training|ELI5-TRAINING]]
-* [[[Anime Training|Anime-Training]]
+* [[Anime Training|Anime-Training]]
 
 **Advanced Stuffs**
 
@@ -21,4 +21,3 @@
 * [[Out of memory|Troubleshooting#OOM]]
 * [[Overtrain|Troubleshooting#Overtraining]]
 * [[Debugging|Troubleshooting#Debugging]]
-* [[Batching|Troubleshooting#batching-and-grad]]
