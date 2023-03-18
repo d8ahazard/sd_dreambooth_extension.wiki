@@ -2,10 +2,16 @@
 
 The main branch is akin to a beta release, expect bugs. Any other branches are early alpha and may break core features. Please be patient and descriptive when creating issues or requesting help in the [Discord](https://discord.gg/pdh69hs8cX).
 
-## SD Dreambooth Extension
+## Looking for a Guide?
+Check out the [[ELI5 Training|ELI5-Training]] guide.
 
-This is a WIP port of [Shivam Shriao's Diffusers Repo](https://github.com/ShivamShrirao/diffusers/tree/main/examples/dreambooth), which is a modified version of the default [Huggingface Diffusers Repo](https://github.com/huggingface/diffusers) optimized for better performance on lower-VRAM GPUs.
+## About
 
-**Currently only 10GB and higher VRAM GPUs are supported**
+This is a WIP port and extension of [Shivam Shriao's Diffusers Repo](https://github.com/ShivamShrirao/diffusers/tree/main/examples/dreambooth), which is a modified version of the default [Huggingface Diffusers Repo](https://github.com/huggingface/diffusers) optimized for better performance on lower-VRAM GPUs.
 
-It also adds several other features, including training multiple concepts simultaneously, and bucketing.
+Several features have added including:
+- LoRa and LoRa Extended
+- Training multiple concepts simultaneously
+- Improved dataset processing (e.g. bucketing, caption processing, and caching)
+- Expanded optimizer, attention, and scheduler options
+- Finer control of class image generation
