@@ -4,8 +4,8 @@
 * [1. Create a dataset](#1-create-a-dataset)
 * [2. Model column](#2-model-column)
 * [3. Input column](#3-input-column)
-* [4. Train](#3-train)
-* [5. Test results](#4-test-results)
+* [4. Train](#4-train)
+* [5. Test results](#5-test-results)
 * [Other info](#other-info)
 <!-- TOC -->
 
