@@ -2,7 +2,7 @@ When you train with captions, the model will associate each input images with ea
 This is undesirable if you are training a specific subject like a person.
 
 For example, let's say I am making a model of `Arnold Schwarzenegger`.
-I have 3 instance images of him with the following captions (no `[filewords]`):
+I have 3 instance images of him with the following captions:
 
 (1) `Arnold Schwarzenegger, man, sunglasses, black coat, muscular, scene from Terminator`, (2) `Arnold Schwarzenegger, man, suit, red tie, smiling`, (3) `Arnold Schwarzenegger, muscular, smiling, man, flexing, black and white`
 
