@@ -125,10 +125,10 @@ The default is `constant_with_warmup` with `0` warmup steps.
 For beginners, I'd recommend setting the number of warmup steps to `500`.
 More advanced dreambooth users may find benefits from other schedulers and settings.
 
-### Image Processing and Miscellaneous
+### Image Processing
 New users should leave these unchanged.
 
-### Advanced
+### Tuning
 For beginners, the **Performance Wizard** should handle most of this for you (except for Text Encoder).
 However, you may want to change:
 - **Memory Attention** = `Default` (if you are using Torch2 or have >= 16 VRAM)
@@ -140,6 +140,9 @@ If you are **not** using class images, **Prior Loss Weight** does nothing.
 It determines how much weight is given to the class images (higher value = more class weight).
 If you aren't getting enough training, reduce **Prior Loss Weight**.
 If your concept is "bleeding" beyond the desired tokens, increase **Prior Loss Weight**.
+
+### Advanced
+New users should leave these unchanged.
 
 
 ## Concepts tab
